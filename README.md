@@ -1,1 +1,1 @@
-# speed-math-cs-example
+speed sample
